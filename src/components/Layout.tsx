@@ -54,7 +54,7 @@ export default function Layout() {
       </main>
       <SectionErrorBoundary name="footer">
         <FooterSimple
-      brand="Fencing Pro"
+      brand="L'Élégance Marocaine"
       columns={[
         {
           title: "خدماتنا",
