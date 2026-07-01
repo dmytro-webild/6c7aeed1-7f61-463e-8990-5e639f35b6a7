@@ -10,31 +10,12 @@ export default function FeaturesSection(): React.JSX.Element {
     <div id="features" data-section="features">
         <SectionErrorBoundary name="features">
               <FeaturesMediaCarousel
-          tag="لماذا تختارنا"
-          title="جودة لا تضاهى"
-          description="خدماتنا تتميز بالمتانة والتصميم الرائع"
-          items={[
-            {
-              title: "مواد عالية الجودة",
-              description: "نستخدم أفضل أنواع المعدن والمواد المقاومة للصدأ.",
-              buttonIcon: "CheckCircle",
-              imageSrc: "http://img.b2bpic.net/free-photo/metal-surface-with-lines-rust_23-2148399302.jpg",
-            },
-            {
-              title: "تصاميم عصرية",
-              description: "لمسات تجمع بين التراث المغربي والتصاميم العصرية.",
-              buttonIcon: "Sparkles",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-girl-pajamas-with-pillow-relaxes-garden_72229-600.jpg",
-            },
-            {
-              title: "دقة في التركيب",
-              description: "فريقنا يهتم بأدق التفاصيل لضمان أمان طويل الأمد.",
-              buttonIcon: "Shield",
-              imageSrc: "http://img.b2bpic.net/free-photo/disabled-fencers-special-equipment-fighting-from-their-wheelchairs_23-2149229555.jpg",
-            },
-          ]}
-          textAnimation="fade"
-        />
+        tag="مميزاتنا"
+        title="لماذا تختارين L'Élégance Marocaine"
+        description="اكتشفي ما يميز مجموعتنا من الإكسسوارات الفاخرة"
+        items={[{"description":"نستخدم أجود أنواع المعادن والأحجار الكريمة لضمان لمعان يدوم طويلاً.","buttonIcon":"Sparkles","imageSrc":"https://images.unsplash.com/photo-1599643478524-fb66f70d0026?q=80&w=2069&auto=format&fit=crop#.jpg","title":"جودة استثنائية"},{"title":"تصاميم فريدة","imageSrc":"https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=2070&auto=format&fit=crop#.jpg","buttonIcon":"Star","description":"تصاميم حصرية تجمع بين الأصالة المغربية واللمسات العصرية العالمية."},{"title":"تنوع يناسبكِ","description":"قطع مصممة بعناية لتناسب مختلف الأذواق والمناسبات.","buttonIcon":"Heart","imageSrc":"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=2070&auto=format&fit=crop#.jpg"}]}
+        textAnimation="fade"
+      />
         </SectionErrorBoundary>
       </div>
   );
