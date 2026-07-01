@@ -10,20 +10,14 @@ export default function HeroSection(): React.JSX.Element {
     <div id="hero" data-section="hero">
         <SectionErrorBoundary name="hero">
               <HeroOverlay
-          tag="استشارة مجانية"
-          title="أفضل خدمات تركيب إكسسوارات وسياج في المغرب"
-          description="نقدم لكم حلولاً احترافية لتركيب السياج والإكسسوارات المعدنية التي تجمع بين الأمان والجمالية العصرية. احصل الآن على استشارة مجانية في الموقع أو عرض سعر مخصص لتأمين وتجميل منزلك في المغرب."
-          primaryButton={{
-            text: "احصل على استشارة مجانية",
-            href: "#contact",
-          }}
-          secondaryButton={{
-            text: "اطلب عرض سعر مخصص",
-            href: "#services",
-          }}
-          imageSrc="http://img.b2bpic.net/free-photo/woman-sitting-with-suitcase-park_23-2148328848.jpg"
-          textAnimation="slide-up"
-        />
+        tag="تشكيلة جديدة"
+        title="أرقى الإكسسوارات النسائية في المغرب"
+        description="اكتشفي تشكيلتنا الحصرية من الإكسسوارات النسائية الراقية التي تجمع بين الأناقة العصرية واللمسة المغربية الأصيلة. تصاميم فريدة تبرز جمالك وتكمل إطلالتك في كل مناسبة."
+        primaryButton={{"href":"#products","text":"تسوقي الآن"}}
+        secondaryButton={{"href":"#about","text":"اكتشفي المزيد"}}
+        imageSrc="https://picsum.photos/seed/1493118101/1200/800"
+        textAnimation="slide-up"
+      />
         </SectionErrorBoundary>
       </div>
   );
