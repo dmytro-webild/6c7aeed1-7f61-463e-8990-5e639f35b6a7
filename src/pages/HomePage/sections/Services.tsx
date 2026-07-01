@@ -10,48 +10,12 @@ export default function ServicesSection(): React.JSX.Element {
     <div id="services" data-section="services">
         <SectionErrorBoundary name="services">
               <FeaturesImageBento
-          tag="خدماتنا"
-          title="تشكيلة السياج المعدني"
-          description="استكشف خدماتنا لتركيب سياج احترافي ومعدني بجودة عالية."
-          items={[
-            {
-              title: "سياج عصري للمنازل",
-              description: "أمان وخصوصية كاملة لمنزلك.",
-              imageSrc: "http://img.b2bpic.net/free-photo/abstract-minimal-background-with-floor_23-2149207692.jpg",
-            },
-            {
-              title: "سياج معدني مزخرف",
-              description: "جمالية كلاسيكية فخمة.",
-              imageSrc: "http://img.b2bpic.net/free-photo/abstract-background-bench-made-metal-bars-park-idea-background-screensaver-article-about-travel-urban-environment_166373-3096.jpg",
-            },
-            {
-              title: "سياج أمني متين",
-              description: "حماية قصوى لكل مساحاتك.",
-              imageSrc: "http://img.b2bpic.net/free-photo/shadows-made-by-daylight-city-with-architecture_23-2149451203.jpg",
-            },
-            {
-              title: "سياج حديدي مشغول",
-              description: "دقة في الصناعة وتفاصيل جذابة.",
-              imageSrc: "http://img.b2bpic.net/free-photo/woman-leaning-garden-fence-with-holding-travelling-suitcase-bag-outdoors_23-2148221980.jpg",
-            },
-            {
-              title: "سياج بلمسات عصرية",
-              description: "بساطة وأناقة في التصميم.",
-              imageSrc: "http://img.b2bpic.net/free-photo/metal-fence-shadow-balcony-with-view-grassy-field-sunny-day_181624-2835.jpg",
-            },
-            {
-              title: "سياج خارجي فاخر",
-              description: "أفضل المواد لمقاومة العوامل الجوية.",
-              imageSrc: "http://img.b2bpic.net/free-vector/luxury-golden-decorative-banners_23-2147549565.jpg",
-            },
-            {
-              title: "تركيب سياج مخصص",
-              description: "تصاميم حسب طلبك واحتياجك.",
-              imageSrc: "http://img.b2bpic.net/free-photo/fashion-bearded-hipster-posing-fence-style-diversity_482257-36988.jpg",
-            },
-          ]}
-          textAnimation="slide-up"
-        />
+        tag="منتجاتنا"
+        title="تشكيلة الإكسسوارات الفاخرة"
+        description="استكشفي تشكيلتنا الواسعة من الإكسسوارات التي تضفي لمسة من الأناقة على كل إطلالة."
+        items={[{"description":"أناقة لا تفنى مع الزمن.","title":"مجوهرات كلاسيكية","imageSrc":"https://images.unsplash.com/photo-1599643478514-4a858bf7e5f2?q=80&w=2069&auto=format&fit=crop#.jpg"},{"description":"تصاميم جريئة ومبتكرة.","title":"إكسسوارات عصرية","imageSrc":"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=2070&auto=format&fit=crop#.jpg"},{"description":"لمسة من التراث في كل قطعة.","title":"تصاميم مستوحاة من التراث","imageSrc":"https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=2070&auto=format&fit=crop#.jpg"},{"title":"حقائب يد فاخرة","imageSrc":"https://images.unsplash.com/photo-1584916201218-f4242ceb4809?q=80&w=2015&auto=format&fit=crop#.jpg","description":"أكملي إطلالتك بأناقة."},{"description":"تفاصيل تصنع الفارق.","title":"أحزمة أنيقة","imageSrc":"https://images.unsplash.com/photo-1509319117193-57bab727e09d?q=80&w=2187&auto=format&fit=crop#.jpg"},{"description":"لمسة من الرقي.","imageSrc":"https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=2070&auto=format&fit=crop#.jpg","title":"أوشحة حريرية"},{"description":"تصاميم تناسب ذوقك الفريد.","title":"إكسسوارات مخصصة","imageSrc":"https://images.unsplash.com/photo-1599643478524-fb66f70d0026?q=80&w=2069&auto=format&fit=crop#.jpg"}]}
+        textAnimation="slide-up"
+      />
         </SectionErrorBoundary>
       </div>
   );
