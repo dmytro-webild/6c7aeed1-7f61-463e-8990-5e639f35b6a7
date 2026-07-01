@@ -79,7 +79,7 @@ export default function Layout() {
           ],
         },
       ]}
-      copyright="© 2024 Fencing Pro. جميع الحقوق محفوظة."
+      copyright="© 2024 L'Élégance Marocaine. جميع الحقوق محفوظة."
       links={[
         {
           label: "سياسة الخصوصية",
