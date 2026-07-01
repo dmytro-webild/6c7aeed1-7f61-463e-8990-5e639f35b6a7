@@ -42,7 +42,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarInline
-      logo="Fencing Pro"
+      logo="L'Élégance Marocaine"
       ctaButton={{
         text: "احجز خدمتك",
         href: "#contact",
