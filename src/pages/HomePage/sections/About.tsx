@@ -10,12 +10,12 @@ export default function AboutSection(): React.JSX.Element {
     <div id="about" data-section="about">
         <SectionErrorBoundary name="about">
               <AboutMediaOverlay
-          tag="من نحن"
-          title="خبرة تضمن الجودة"
-          description="نحن متخصصون في تركيب سياج وإكسسوارات نسائية للمنازل في المغرب، نحرص على تقديم تصاميم تعزز من خصوصية منزلك وتضيف لمسة جمالية وفخامة."
-          imageSrc="http://img.b2bpic.net/free-photo/bearded-man-riding-bicycle-near-fence_23-2147713871.jpg"
-          textAnimation="fade-blur"
-        />
+        tag="من نحن"
+        title="أناقتكِ، شغفنا"
+        description="في L'Élégance Marocaine، نؤمن بأن الإكسسوارات هي سر الأناقة المتكاملة. نقدم لكِ مجموعة مختارة بعناية من أرقى القطع التي تعكس ذوقك الرفيع وتضفي لمسة من السحر على إطلالتك اليومية والمناسبات الخاصة."
+        imageSrc="https://picsum.photos/seed/209585552/1200/800"
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
