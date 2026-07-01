@@ -57,14 +57,14 @@ export default function Layout() {
       brand="L'Élégance Marocaine"
       columns={[
         {
-          title: "خدماتنا",
+          title: "منتجاتنا",
           items: [
             {
-              label: "سياج حديدي",
+              label: "حقائب نسائية",
               href: "#",
             },
             {
-              label: "إكسسوارات معدنية",
+              label: "مجوهرات وإكسسوارات",
               href: "#",
             },
           ],
