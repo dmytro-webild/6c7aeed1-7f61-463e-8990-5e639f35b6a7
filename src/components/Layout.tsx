@@ -42,7 +42,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarInline
-      logo="Fencing Pro"
+      logo="L'Élégance Marocaine"
       ctaButton={{
         text: "احجز خدمتك",
         href: "#contact",
@@ -54,17 +54,17 @@ export default function Layout() {
       </main>
       <SectionErrorBoundary name="footer">
         <FooterSimple
-      brand="Fencing Pro"
+      brand="L'Élégance Marocaine"
       columns={[
         {
-          title: "خدماتنا",
+          title: "منتجاتنا",
           items: [
             {
-              label: "سياج حديدي",
+              label: "حقائب نسائية",
               href: "#",
             },
             {
-              label: "إكسسوارات معدنية",
+              label: "مجوهرات وإكسسوارات",
               href: "#",
             },
           ],
@@ -79,7 +79,7 @@ export default function Layout() {
           ],
         },
       ]}
-      copyright="© 2024 Fencing Pro. جميع الحقوق محفوظة."
+      copyright="© 2024 L'Élégance Marocaine. جميع الحقوق محفوظة."
       links={[
         {
           label: "سياسة الخصوصية",
