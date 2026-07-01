@@ -14,15 +14,15 @@ export default function HomePage() {
   <div id="hero" data-section="hero">
     <SectionErrorBoundary name="hero">
           <HeroOverlay
-      tag="خدمات احترافية"
+      tag="استشارة مجانية"
       title="أفضل خدمات تركيب إكسسوارات وسياج في المغرب"
-      description="نقدم لكم حلولاً احترافية لتركيب السياج والإكسسوارات المعدنية التي تجمع بين الأمان والجمالية العصرية، صُممت خصيصاً لتناسب منازلكم في المغرب."
+      description="نقدم لكم حلولاً احترافية لتركيب السياج والإكسسوارات المعدنية التي تجمع بين الأمان والجمالية العصرية. احصل الآن على استشارة مجانية في الموقع أو عرض سعر مخصص لتأمين وتجميل منزلك في المغرب."
       primaryButton={{
-        text: "احجز خدمتك الآن",
+        text: "احصل على استشارة مجانية",
         href: "#contact",
       }}
       secondaryButton={{
-        text: "اكتشف أعمالنا",
+        text: "اطلب عرض سعر مخصص",
         href: "#services",
       }}
       imageSrc="http://img.b2bpic.net/free-photo/woman-sitting-with-suitcase-park_23-2148328848.jpg"
